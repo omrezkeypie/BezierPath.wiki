@@ -36,7 +36,7 @@ Takes in a T value from 0-1 and returns the derivative of that T value.
 ## CalculateClosestPoint
 
 ```lua
-Path:CalculateClosestPoint(Position : Vector3) : (Vector3,number)
+Path:CalculateClosestPoint(Position : Vector3) : (CFrame,number)
 ```
 
-Takes in a Vector3 position and returns the closest point and the closest T value on the path to the inputted position.
+Takes in a Vector3 position and returns the closest cframe and the closest T value on the path to the inputted position.

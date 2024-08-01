@@ -47,4 +47,6 @@ Takes in a Vector3 position and returns the closest cframe and the closest T val
 Path:VisualizePath()
 ```
 
+##VisualizePath
+
 Visualizes the path. Used for debug purposes.

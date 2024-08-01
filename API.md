@@ -1,9 +1,10 @@
 ## Constructor
 
 ```lua
-BezierPath.new(Positions : {Vector3},CurveSize : number) : Path
+BezierPath.new(Positions : {Vector3},CurveSize : number | {number}) : Path
 ```
 Takes in a table of positions which will be used as the waypoints for the spline and takes in a number to control the size of the curve between the waypoints and returns the path object.
+Optionally you can also input a table of curve sizes where each curve size corresponds to the same position in the positions table. if an index is empty in the curve size table BezierPath will use the default curve size which is 3
 
 ## CalculateUniformCFrame
 

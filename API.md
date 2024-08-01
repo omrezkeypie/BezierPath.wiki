@@ -42,3 +42,9 @@ Path:CalculateClosestPoint(Position : Vector3) : (CFrame,number)
 ```
 
 Takes in a Vector3 position and returns the closest cframe and the closest T value on the path to the inputted position.
+
+```lua
+Path:VisualizePath()
+```
+
+Visualizes the path. Used for debug purposes.
